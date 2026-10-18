@@ -1,0 +1,43 @@
+{
+  "name": "account-executive-jobs",
+  "version": "1.0.4",
+  "description": "Search account executive jobs and manage employer hiring workflows.",
+  "author": {
+    "name": "854 Labs",
+    "email": "support@accountexecutivejobs.com",
+    "url": "https://accountexecutivejobs.com/"
+  },
+  "homepage": "https://accountexecutivejobs.com/chatgpt",
+  "keywords": [
+    "account-executive",
+    "sales-jobs",
+    "recruiting",
+    "applicants"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Account Executive Jobs",
+    "shortDescription": "Sales jobs and hiring",
+    "longDescription": "For sales job seekers and hiring teams. Search current AccountExecutiveJobs.com roles, get personalized recommendations, save jobs, track applications and apply to eligible jobs. Employers can draft, publish and manage their own job posts, and review their company's applicants and resumes. Every consequential change, such as an application, job post, applicant stage, note or preference update, is shown as an exact preview first and happens only after you confirm it. Each account sees only its own data, and employers see only applications to their own company's jobs.",
+    "developerName": "854 Labs",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Search sales jobs",
+      "Apply to jobs",
+      "Manage owned jobs",
+      "Review applicants"
+    ],
+    "websiteURL": "https://accountexecutivejobs.com/",
+    "supportURL": "https://accountexecutivejobs.com/contact",
+    "privacyPolicyURL": "https://accountexecutivejobs.com/legal/privacy",
+    "termsOfServiceURL": "https://accountexecutivejobs.com/legal/terms",
+    "defaultPrompt": [
+      "Show me the newest remote account executive jobs.",
+      "Show my employer's live jobs and posting capacity.",
+      "List applications for one of my company's jobs."
+    ],
+    "brandColor": "#1677F2",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

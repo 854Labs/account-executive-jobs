@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "account-executive-jobs",
+  "version": "1.0.0",
+  "description": "Search account executive and sales jobs, apply with confirmation, and manage employer jobs and applicants on AccountExecutiveJobs.com.",
+  "author": {
+    "name": "854 Labs",
+    "email": "support@accountexecutivejobs.com",
+    "url": "https://accountexecutivejobs.com/"
+  },
+  "homepage": "https://accountexecutivejobs.com/",
+  "repository": "https://github.com/854Labs/account-executive-jobs",
+  "license": "MIT",
+  "keywords": ["account-executive", "sales-jobs", "recruiting", "hiring", "job-search"]
+}

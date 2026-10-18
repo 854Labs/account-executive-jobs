@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "account-executive-jobs": {
+      "type": "streamable-http",
+      "url": "https://mcp.accountexecutivejobs.com/mcp"
+    }
+  }
+}

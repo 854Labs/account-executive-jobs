@@ -1,0 +1,10 @@
+{
+  "name": "account-executive-jobs",
+  "version": "1.0.0",
+  "description": "Search account executive and sales jobs, apply with confirmation, and manage employer jobs and applicants on AccountExecutiveJobs.com.",
+  "mcpServers": {
+    "account-executive-jobs": {
+      "httpUrl": "https://mcp.accountexecutivejobs.com/mcp"
+    }
+  }
+}

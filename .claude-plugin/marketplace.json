@@ -1,0 +1,17 @@
+{
+  "name": "854labs",
+  "owner": {
+    "name": "854 Labs",
+    "email": "support@accountexecutivejobs.com"
+  },
+  "metadata": {
+    "description": "Plugins published by 854 Labs."
+  },
+  "plugins": [
+    {
+      "name": "account-executive-jobs",
+      "source": "./",
+      "description": "Search account executive and sales jobs, apply with confirmation, and manage employer hiring on AccountExecutiveJobs.com."
+    }
+  ]
+}
