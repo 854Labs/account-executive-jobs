@@ -26,6 +26,12 @@ as `com.accountexecutivejobs/mcp`.
   and nothing is sent until you confirm.
 - Track and withdraw your applications.
 
+**Founders hiring their first salesperson**
+
+- A guided skill walks you through the first sales hire: founding AE or SDR, base, OTE and
+  quota from your own numbers, territory, the job description and an interview scorecard, then
+  drafts and previews the job post for you.
+
 **Employers**
 
 - Draft, edit, publish, pause and close your company's job posts.
