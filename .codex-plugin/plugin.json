@@ -14,7 +14,7 @@
     "recruiting",
     "applicants"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Account Executive Jobs",
     "shortDescription": "Sales jobs and hiring",

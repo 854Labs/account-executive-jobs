@@ -2,17 +2,7 @@
   "mcpServers": {
     "account-executive-jobs": {
       "type": "http",
-      "url": "https://mcp.accountexecutivejobs.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": { "mode": "dcr" },
-            "resource": "https://mcp.accountexecutivejobs.com/mcp",
-            "baseScopes": ["openid"]
-          }
-        }
-      }
+      "url": "https://mcp.accountexecutivejobs.com/mcp"
     }
   }
 }
