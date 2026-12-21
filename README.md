@@ -1,4 +1,6 @@
 # Account Executive Jobs
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-854labs-account-executive-jobs-990b9f42/badge.svg)](https://www.tensorblock.co/mcp/servers/github-854labs-account-executive-jobs-990b9f42)
+
 
 Find account executive and sales jobs, apply with a preview you confirm, and manage your
 company's job posts and applicants on [AccountExecutiveJobs.com](https://accountexecutivejobs.com),
